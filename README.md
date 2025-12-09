@@ -1,16 +1,31 @@
-## Hi there 👋
+👋 Hi, I'm Sakshi Joshi!
 
-<!--
-**sakshijoshi0506-dot/sakshijoshi0506-dot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Computer Science Student  
+### 🌱 Frontend Learner (HTML | CSS | JavaScript)  
+### 🚀 Learning Web Development | Building Small Projects  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔧 Skills I'm Learning
+- HTML  
+- CSS  
+- JavaScript  
+- Git & GitHub  
+
+---
+
+## 📌 About Me
+- 🎓 CS Student  
+- 🌱 Currently learning frontend development  
+- 📚 Working on small practice projects  
+- 💡 Improving my coding and problem-solving skills  
+
+---
+
+## 📫 Connect with me
+LinkedIn: https://www.linkedin.com/in/sakshi-joshi-42451b393/
+
+---
+
+⭐ **Thanks for visiting my profile!**
+
